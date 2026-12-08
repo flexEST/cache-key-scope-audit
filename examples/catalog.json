@@ -1,0 +1,11 @@
+{
+  "dimensions": ["component", "locale", "representation", "revision"],
+  "key": ["component"],
+  "fixtures": [
+    {"id":"banner-a","shape":"banner-title","values":{"component":"banner","locale":"a","representation":"html","revision":"v1"}},
+    {"id":"banner-b","shape":"banner-title-and-caption","values":{"component":"banner","locale":"b","representation":"html","revision":"v1"}},
+    {"id":"card-1","shape":"card-basic","values":{"component":"card","locale":"a","representation":"html","revision":"v1"}},
+    {"id":"card-2","shape":"card-with-summary","values":{"component":"card","locale":"a","representation":"html","revision":"v2"}},
+    {"id":"card-3","shape":"card-with-summary","values":{"component":"card","locale":"b","representation":"html","revision":"v2"}}
+  ]
+}
